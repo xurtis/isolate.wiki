@@ -5,7 +5,7 @@ This document outlines the design plans of this crate moving forward.
 The [Google Chrome Sandbox][chrome-sandbox] will be used extensively as
 a basis for this project.
 
-[chrome-sanbox]: https://chromium.googlesource.com/chromium/src/+/b4730a0c2773d8f6728946013eb812c6d3975bec/docs/design/sandbox.md
+[chrome-sandbox]: https://chromium.googlesource.com/chromium/src/+/b4730a0c2773d8f6728946013eb812c6d3975bec/docs/design/sandbox.md
 
 # Goals
 
